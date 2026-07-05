@@ -1,0 +1,6 @@
+{
+  "name": "Madidis Group Holdings - Plant & Equipment Hire",
+  "description": "Industrial plant and heavy equipment hire website featuring equipment catalog, quote requests, services, project gallery, and company information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
